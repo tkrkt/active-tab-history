@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Tab History</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <div id="history-list"></div>
+  </div>
+  <div class="settings">
+    <div class="setting-item">
+      <label for="max-history-size" data-i18n="maxHistorySize"></label>
+      <input type="number" id="max-history-size" min="1" max="1000" value="100">
+    </div>
+    <button id="clear-all" class="clear-button" data-i18n="clearAll"></button>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

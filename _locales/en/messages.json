@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Active Tab History"
+  },
+  "extDescription": {
+    "message": "Track your tab activation history. View recently activated tabs and pages in the side panel."
+  },
+  "maxHistorySize": {
+    "message": "Max items:"
+  },
+  "clearAll": {
+    "message": "Clear All"
+  },
+  "emptyHistory": {
+    "message": "No history yet"
+  },
+  "justNow": {
+    "message": "Just now"
+  },
+  "minutesAgo": {
+    "message": "$COUNT$ min ago",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmClearAll": {
+    "message": "Clear all history?"
+  },
+  "deleteItem": {
+    "message": "Delete"
+  }
+}

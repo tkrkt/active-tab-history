@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Active Tab History"
+  },
+  "extDescription": {
+    "message": "タブのアクティブ化履歴を記録します。最近アクティブにしたタブやページをサイドパネルで確認できます。"
+  },
+  "maxHistorySize": {
+    "message": "最大保存件数:"
+  },
+  "clearAll": {
+    "message": "すべて削除"
+  },
+  "emptyHistory": {
+    "message": "履歴がありません"
+  },
+  "justNow": {
+    "message": "たった今"
+  },
+  "minutesAgo": {
+    "message": "$COUNT$分前",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmClearAll": {
+    "message": "すべての履歴を削除しますか？"
+  },
+  "deleteItem": {
+    "message": "削除"
+  }
+}
